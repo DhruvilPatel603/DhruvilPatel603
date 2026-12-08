@@ -30,14 +30,14 @@
     <rect x="24" y="78" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="34" y="90" width="64" height="22" rx="6" fill="#050811" stroke="#00f0ff" stroke-opacity="0.65"/>
   <text class="mono" x="66" y="105" text-anchor="middle" font-size="10" font-weight="700" fill="#00f0ff">OPEN</text>
-  <text class="mono" x="110" y="97" font-size="11.5" font-weight="700" fill="#e2e8f0">anmolkapil/plexo #261</text>
-  <text class="sans" x="110" y="115" font-size="11.5" fill="#94a3b8">feat(startup): option to start Plexo minimized in system…</text>
+  <text class="mono" x="110" y="97" font-size="11.5" font-weight="700" fill="#e2e8f0">anmolkapil/plexo #299</text>
+  <text class="sans" x="110" y="115" font-size="11.5" fill="#94a3b8">feat(i18n): add i18next foundation, language setting, and…</text>
   <text class="mono" x="566" y="97" text-anchor="end" font-size="10.5" fill="#64748b">Dec 07</text>
   <rect x="24" y="132" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="34" y="144" width="64" height="22" rx="6" fill="#050811" stroke="#00f0ff" stroke-opacity="0.65"/>
   <text class="mono" x="66" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#00f0ff">OPEN</text>
-  <text class="mono" x="110" y="151" font-size="11.5" font-weight="700" fill="#e2e8f0">anmolkapil/plexo #299</text>
-  <text class="sans" x="110" y="169" font-size="11.5" fill="#94a3b8">feat(i18n): add i18next foundation, language setting, and…</text>
+  <text class="mono" x="110" y="151" font-size="11.5" font-weight="700" fill="#e2e8f0">anmolkapil/plexo #261</text>
+  <text class="sans" x="110" y="169" font-size="11.5" fill="#94a3b8">feat(startup): option to start Plexo minimized in system…</text>
   <text class="mono" x="566" y="151" text-anchor="end" font-size="10.5" fill="#64748b">Dec 07</text>
   <rect x="24" y="186" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="34" y="198" width="64" height="22" rx="6" fill="#050811" stroke="#64748b" stroke-opacity="0.65"/>
@@ -62,32 +62,32 @@
     <rect x="620" y="78" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="630" y="90" width="56" height="22" rx="6" fill="#050811" stroke="#3b82f6" stroke-opacity="0.65"/>
   <text class="mono" x="658" y="105" text-anchor="middle" font-size="10" font-weight="700" fill="#3b82f6">PUSH</text>
-  <text class="mono" x="698" y="97" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/DhruvilPatel603 · main</text>
-  <text class="sans" x="698" y="115" font-size="11.5" fill="#94a3b8">Add live activity &amp; PR feed SVGs and generator script</text>
-  <text class="mono" x="1162" y="97" text-anchor="end" font-size="10.5" fill="#64748b">Nov 27</text>
+  <text class="mono" x="698" y="97" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/plexo · feat/i18n-setup</text>
+  <text class="sans" x="698" y="115" font-size="11.5" fill="#94a3b8">fix(i18n): localize notifications, map bare zh, and apply…</text>
+  <text class="mono" x="1162" y="97" text-anchor="end" font-size="10.5" fill="#64748b">Dec 07</text>
   <rect x="620" y="132" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="630" y="144" width="56" height="22" rx="6" fill="#050811" stroke="#3b82f6" stroke-opacity="0.65"/>
   <text class="mono" x="658" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#3b82f6">PUSH</text>
-  <text class="mono" x="698" y="151" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/plexo · feature-start-minim…</text>
-  <text class="sans" x="698" y="169" font-size="11.5" fill="#94a3b8">feat(startup): option to start Plexo minimized in system…</text>
+  <text class="mono" x="698" y="151" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/DhruvilPatel603 · main</text>
+  <text class="sans" x="698" y="169" font-size="11.5" fill="#94a3b8">Add live activity &amp; PR feed SVGs and generator script</text>
   <text class="mono" x="1162" y="151" text-anchor="end" font-size="10.5" fill="#64748b">Nov 27</text>
   <rect x="620" y="186" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="630" y="198" width="56" height="22" rx="6" fill="#050811" stroke="#3b82f6" stroke-opacity="0.65"/>
   <text class="mono" x="658" y="213" text-anchor="middle" font-size="10" font-weight="700" fill="#3b82f6">PUSH</text>
-  <text class="mono" x="698" y="205" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/DhruvilPatel603 · main</text>
-  <text class="sans" x="698" y="223" font-size="11.5" fill="#94a3b8">feat: embed custom 16-bit pixel-art portrait in animated…</text>
+  <text class="mono" x="698" y="205" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/plexo · feature-start-minim…</text>
+  <text class="sans" x="698" y="223" font-size="11.5" fill="#94a3b8">feat(startup): option to start Plexo minimized in system…</text>
   <text class="mono" x="1162" y="205" text-anchor="end" font-size="10.5" fill="#64748b">Nov 27</text>
   <rect x="620" y="240" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="630" y="252" width="56" height="22" rx="6" fill="#050811" stroke="#3b82f6" stroke-opacity="0.65"/>
   <text class="mono" x="658" y="267" text-anchor="middle" font-size="10" font-weight="700" fill="#3b82f6">PUSH</text>
   <text class="mono" x="698" y="259" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/DhruvilPatel603 · main</text>
-  <text class="sans" x="698" y="277" font-size="11.5" fill="#94a3b8">feat: replace Tech Arsenal table with borderless cyber SV…</text>
+  <text class="sans" x="698" y="277" font-size="11.5" fill="#94a3b8">feat: embed custom 16-bit pixel-art portrait in animated…</text>
   <text class="mono" x="1162" y="259" text-anchor="end" font-size="10.5" fill="#64748b">Nov 27</text>
   <rect x="620" y="294" width="556" height="46" rx="9" fill="#0d1424" stroke="#1e293b"/>
   <rect x="630" y="306" width="56" height="22" rx="6" fill="#050811" stroke="#3b82f6" stroke-opacity="0.65"/>
   <text class="mono" x="658" y="321" text-anchor="middle" font-size="10" font-weight="700" fill="#3b82f6">PUSH</text>
   <text class="mono" x="698" y="313" font-size="11.5" font-weight="700" fill="#e2e8f0">DhruvilPatel603/DhruvilPatel603 · main</text>
-  <text class="sans" x="698" y="331" font-size="11.5" fill="#94a3b8">feat: animate hero avatar assembling from 24x24 scattered…</text>
+  <text class="sans" x="698" y="331" font-size="11.5" fill="#94a3b8">feat: replace Tech Arsenal table with borderless cyber SV…</text>
   <text class="mono" x="1162" y="313" text-anchor="end" font-size="10.5" fill="#64748b">Nov 27</text>
 
   <!-- Footer Status Bar -->
