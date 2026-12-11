@@ -30,7 +30,9 @@
 <a href="https://www.codechef.com/users/pateldhruvil">
   <img src="https://img.shields.io/badge/CODECHEF-090D16?style=for-the-badge&logo=codechef&logoColor=38BDF8" alt="CodeChef" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=DhruvilPatel603&amp;label=%E2%8C%81+Signal+Hits&amp;color=155e75&amp;style=flat" height="28" alt="Signal Hits (profile views)" />
+<img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DDhruvilPatel603&amp;query=%28%2F%2F*%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&amp;label=SIGNAL%20HITS&amp;style=for-the-badge&amp;labelColor=090D16&amp;color=262052&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIgMTJoNWwzLTYgNCAxMiAzLTZoNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBmMGZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B&amp;cacheSeconds=300" alt="Signal Hits (profile views)" />
+<!-- Keep recording profile hits directly while Shields caches the displayed total. -->
+<img src="https://komarev.com/ghpvc/?username=DhruvilPatel603&amp;style=pixel" width="1" height="1" alt="" />
 
 </div>
 
