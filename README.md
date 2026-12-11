@@ -30,7 +30,7 @@
 <a href="https://www.codechef.com/users/pateldhruvil">
   <img src="https://img.shields.io/badge/CODECHEF-090D16?style=for-the-badge&logo=codechef&logoColor=38BDF8" alt="CodeChef" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=DhruvilPatel603&label=SIGNAL+HITS&color=00f0ff&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=DhruvilPatel603&amp;label=%E2%8C%81+Signal+Hits&amp;color=155e75&amp;style=flat" height="28" alt="Signal Hits (profile views)" />
 
 </div>
 
