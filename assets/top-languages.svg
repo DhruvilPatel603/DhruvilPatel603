@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="148" viewBox="0 0 330 148" role="img" aria-labelledby="title">
+  <title id="title">Top languages in public repositories</title>
+  <rect x="0.5" y="0.5" width="329" height="147" rx="12" fill="#090d16" stroke="#1e293b"/>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="22" y="31" font-size="18" font-weight="700" fill="#00f0ff">Top Languages</text>
+    <circle cx="25" cy="55" r="3.5" fill="#00f0ff"/>
+    <text x="37" y="59">JavaScript</text><text x="306" y="59" text-anchor="end">50.2%</text>
+    <circle cx="25" cy="72" r="3.5" fill="#8b5cf6"/>
+    <text x="37" y="76">SCSS</text><text x="306" y="76" text-anchor="end">29.8%</text>
+    <circle cx="25" cy="89" r="3.5" fill="#f43f8e"/>
+    <text x="37" y="93">PHP</text><text x="306" y="93" text-anchor="end">11.9%</text>
+    <circle cx="25" cy="106" r="3.5" fill="#3b82f6"/>
+    <text x="37" y="110">CSS</text><text x="306" y="110" text-anchor="end">3.1%</text>
+    <circle cx="25" cy="123" r="3.5" fill="#34d399"/>
+    <text x="37" y="127">HTML</text><text x="306" y="127" text-anchor="end">2.1%</text>
+  </g>
+</svg>

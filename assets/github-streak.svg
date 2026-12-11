@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
+  <title id="title">Past-year contribution streaks: 2 days current, 10 days longest</title>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#090d16" stroke="#1e293b"/>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0">
+    <path d="M165 26v143m165-143v143" stroke="#1e293b"/>
+    <circle cx="247.5" cy="75" r="41" fill="none" stroke="#00f0ff" stroke-width="5"/>
+    <g text-anchor="middle">
+      <g font-size="28" font-weight="700">
+        <text x="82.5" y="84">715</text>
+        <text x="247.5" y="84" fill="#00f0ff">2</text>
+        <text x="412.5" y="84">10</text>
+      </g>
+      <text x="82.5" y="135" fill="#94a3b8">Total Contributions</text>
+      <text x="247.5" y="135" font-weight="700" fill="#a78bfa">Current Streak</text>
+      <text x="412.5" y="135" fill="#94a3b8">Longest Streak</text>
+      <text x="82.5" y="158" fill="#94a3b8" font-size="12">Past year</text>
+      <text x="247.5" y="158" fill="#94a3b8" font-size="12">Days</text>
+      <text x="412.5" y="158" fill="#94a3b8" font-size="12">Days in past year</text>
+    </g>
+  </g>
+</svg>

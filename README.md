@@ -137,14 +137,14 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DhruvilPatel603&show_icons=true&hide_border=false&bg_color=090d16&title_color=00f0ff&icon_color=8b5cf6&text_color=e2e8f0&border_color=1e293b&border_radius=12" width="48.5%" alt="Dhruvil Patel GitHub Stats" />&nbsp;<img src="https://streak-stats.demolab.com?user=DhruvilPatel603&background=090d16&border=1e293b&stroke=1e293b&ring=00f0ff&fire=f43f8e&currStreakNum=00f0ff&sideNums=e2e8f0&currStreakLabel=8b5cf6&sideLabels=94a3b8&dates=64748b&border_radius=12" width="50.3%" alt="Dhruvil Patel GitHub Streak" />
+  <img src="./assets/github-stats.svg" width="48.5%" alt="Dhruvil Patel GitHub Stats" />&nbsp;<img src="./assets/github-streak.svg" width="50.3%" alt="Dhruvil Patel GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvilPatel603&layout=compact&hide=jupyter%20notebook&langs_count=5&bg_color=090d16&title_color=00f0ff&text_color=e2e8f0&border_color=1e293b&border_radius=12" width="45.5%" alt="Top Languages" />&nbsp;<img src="./assets/coder-dna.svg" width="53.3%" alt="Coder DNA and Lore Easter Egg" />
+  <img src="./assets/top-languages.svg" width="45.5%" alt="Top Languages" />&nbsp;<img src="./assets/coder-dna.svg" width="53.3%" alt="Coder DNA and Lore Easter Egg" />
 </div>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DhruvilPatel603&bg_color=090d16&color=00f0ff&line=8b5cf6&point=f43f8e&area=true&area_color=3b82f6&border_color=1e293b&radius=12&custom_title=CONTRIBUTION_SIGNAL_WAVE&hide_border=false" width="100%" alt="Contribution Activity Graph" />
+<img src="./assets/contribution-activity.svg" width="100%" alt="Contribution Activity Graph" />
 
 <br/><br/>
 
