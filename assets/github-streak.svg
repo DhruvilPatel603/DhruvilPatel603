@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
-  <title id="title">Past-year contribution streaks: 3 days current, 10 days longest</title>
+  <title id="title">Past-year contribution streaks: 0 days current, 10 days longest</title>
   <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#090d16" stroke="#1e293b"/>
   <g font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0">
     <path d="M165 26v143m165-143v143" stroke="#1e293b"/>
@@ -7,7 +7,7 @@
     <g text-anchor="middle">
       <g font-size="28" font-weight="700">
         <text x="82.5" y="84">733</text>
-        <text x="247.5" y="84" fill="#00f0ff">3</text>
+        <text x="247.5" y="84" fill="#00f0ff">0</text>
         <text x="412.5" y="84">10</text>
       </g>
       <text x="82.5" y="135" fill="#94a3b8">Total Contributions</text>
